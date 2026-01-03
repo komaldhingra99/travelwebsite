@@ -1,0 +1,57 @@
+.auth-container {
+  max-width: 400px;
+  margin: 5rem auto;
+  padding: 2rem;
+  background-color: rgba(255, 255, 255, 0.7); /* white with 85% opacity */
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  backdrop-filter: blur(5px); /* optional: adds slight blur behind the box */
+}
+
+.auth-container h2 {
+  margin-bottom: 1.5rem;
+  color: #0656b2;
+  font-size: 2rem;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px; /* limits form width */
+  width: 100%; /* take full width of container */
+  margin: 0 auto; /* centers the form horizontally */
+  padding: 20px; /* space inside the form */
+  gap: 1rem; /* space between fields */
+  box-sizing: border-box; /* include padding in width */
+}
+
+input[type='text'],
+input[type='email'],
+input[type='password'],
+button {
+  width: 100%; /* stretch input to full form width */
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  box-sizing: border-box; /* ensures padding doesn't overflow */
+}
+
+input:focus {
+  border-color: #2481b8;
+}
+
+button {
+  background-color: #0160cd;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+}
+
+button:hover {
+  background-color: #6a93bc;
+}

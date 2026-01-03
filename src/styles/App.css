@@ -1,0 +1,75 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #668eb1 0%, #f7d4e8 50%, #aeb9c9 100%);
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 700px;
+  margin: 150px auto;
+  padding: 50px;
+  background-color: #ebf1fff8;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(1, 55, 110, 0.2);
+}
+
+h2 {
+  color: #001836;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  margin: 10px 0 5px;
+  font-weight: bold;
+  color: #516080;
+}
+
+select,
+input {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #004080;
+  border-radius: 5px;
+  margin-bottom: 15px;
+}
+
+.btn {
+  width: 100%;
+  padding: 10px;
+  background-color: #004080;
+  color: #b858ca;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #0066cc;
+}
+
+.error {
+  color: red;
+  margin-bottom: 10px;
+}
+
+.itinerary {
+  text-align: center;
+}
+
+.day-card {
+  background-color: hwb(0 100% 0%);
+  border-radius: 8px;
+  padding: 15px;
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+.location-img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}

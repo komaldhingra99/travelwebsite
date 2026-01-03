@@ -1,0 +1,220 @@
+/* General Styles */
+/* body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(#f2faff, #73c5ff, #6cbffb);
+  color: #333;
+} */
+
+/* Navbar */
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  background: url('https://source.unsplash.com/1200x400/?travel') center/cover
+    no-repeat;
+  padding: 80px 20px;
+  color: white;
+}
+.hero h1 {
+  font-size: 36px;
+  margin-bottom: 20px;
+  text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.5);
+}
+.hero input {
+  margin-top: 20px;
+  padding: 10px 15px;
+  width: 300px;
+  border-radius: 5px;
+  border: none;
+  font-size: 16px;
+}
+
+/* Filters */
+.filters {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin: 30px 0;
+}
+.filters select {
+  padding: 8px 12px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+/* Destination Section */
+.destination-section {
+  padding: 20px 50px;
+}
+.destination-section h2 {
+  margin-bottom: 15px;
+  color: #161615;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+/* Scroll wrapper */
+/* Scroll wrapper */
+/* Scroll wrapper */
+.scroll-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  overflow: hidden; /* hide default scroll overflow */
+  padding: 0 30px; /* space for scroll buttons */
+}
+
+/* Scroll buttons */
+.scroll-btn {
+  background: rgba(0, 0, 0, 0.4); /* small dark circle */
+  color: white;
+  border: none;
+  font-size: 20px;
+  width: 35px;
+  height: 35px;
+  padding: 0;
+  cursor: pointer;
+  border-radius: 50%; /* circle */
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: background 0.3s ease;
+}
+.scroll-btn:hover {
+  background: rgba(0, 0, 0, 0.6);
+}
+.scroll-btn.left {
+  left: 5px;
+}
+.scroll-btn.right {
+  right: 5px;
+}
+
+/* Card Grid */
+.card-grid {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  padding: 10px 0;
+}
+.card-grid::-webkit-scrollbar {
+  display: none; /* hide native scrollbar */
+}
+
+/* Card */
+.card {
+  flex: 0 0 auto;
+  width: 250px;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  scroll-snap-align: start;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s;
+}
+.card:hover {
+  transform: translateY(-5px);
+}
+.card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+/* Card Info */
+.card-info {
+  padding: 10px 15px;
+}
+.card-info h3 {
+  margin: 0 0 5px 0;
+  font-size: 18px;
+  color: #ff416c;
+}
+.card-info p {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 5px;
+}
+.card-info span {
+  font-weight: bold;
+  color: #333;
+}
+
+/* Card Actions */
+.card-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.book {
+  background: #ff416c;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.3s;
+}
+.book:hover {
+  background: #ff4b2b;
+}
+.fav {
+  background: none;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  color: #ccc;
+  transition: color 0.3s;
+}
+.fav.active,
+.fav:hover {
+  color: #ff416c;
+}
+.budget {
+  font-weight: 600;
+  color: #ff416c;
+  margin: 5px 0;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #333;
+  color: white;
+  margin-top: 50px;
+  font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .filters {
+    justify-content: center;
+  }
+  .filters select {
+    margin-bottom: 10px;
+  }
+}
+
+@media (max-width: 500px) {
+  .hero input {
+    width: 80%;
+  }
+  .destination-section {
+    padding: 20px;
+  }
+}
